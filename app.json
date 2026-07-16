@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "BrutoChad",
+    "slug": "BrutoChad",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permitir que BrutoChad use tus fotos para cambiar la foto de perfil."
+        }
+      ]
+    ]
+  }
+}

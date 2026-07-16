@@ -1,0 +1,4 @@
+interface:
+  display_name: "BrutoChad React Native"
+  short_description: "Expo React Native workflows for BrutoChad"
+  default_prompt: "Use $brutochad-react-native to improve, test, or debug the BrutoChad Expo app."

@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+.expo-export-check/
+dist/
+web-build/
+coverage/
+*.log
+
+.env
+.env.*
+!.env.example
+
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
